@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SL Store — Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="aurora"></div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="home.html" class="brand"><span class="brand-dot"></span><span>SL STORE</span></a>
+            <div class="nav-links">
+                <a class="active" href="home.html">Home</a>
+                <a href="produk.html">Produk</a>
+                <a href="home.html#benefit">Benefit</a>
+                <a href="home.html#cara">Cara</a>
+            </div>
+            <div class="nav-cta">
+                <a class="btn" href="produk.html">Lihat Paket</a>
+                <a class="btn btn-gold" href="home.html#cara">Chat Admin</a>
+                <button class="hamburger" id="hamburger"><span></span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" style="display:none">
+            <a href="home.html">Home</a>
+            <a href="produk.html">Produk</a>
+            <a href="home.html#benefit">Benefit</a>
+            <a href="home.html#cara">Cara</a>
+        </div>
+    </nav>
+
+    <header class="container" style="padding:80px 0 40px">
+        <div class="card reveal">
+            <div class="eyebrow">Digital Premium Store</div>
+            <h1>Upgrade Kreativitasmu dengan <span style="color:var(--gold)">Produk Digital Resmi</span></h1>
+            <p style="margin-top:8px;max-width:720px">
+                Akses cepat, garansi jelas, support semua device. Pilih paket, bayar, lalu aktif.
+            </p>
+            <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+                <a class="btn btn-gold" href="produk.html">Mulai Pilih Paket</a>
+                <a class="btn" href="home.html#cara">Cara Order</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="benefit" class="container">
+        <div class="reveal">
+            <div class="eyebrow">Keunggulan</div>
+            <h2>Kenapa Pilih SL Store?</h2>
+            <p>Legal, cepat, rapi, dan after-sales yang jelas.</p>
+        </div>
+
+        <div class="grid-3 reveal" style="margin-top:12px">
+            <div class="card">
+                <b>✅ Produk Resmi</b>
+                <p style="font-size:14px;margin-top:6px">Hanya akses legal & official.</p>
+            </div>
+            <div class="card">
+                <b>⚡ Aktivasi Cepat</b>
+                <p style="font-size:14px;margin-top:6px">Diproses cepat tanpa ribet.</p>
+            </div>
+            <div class="card">
+                <b>🛡 Garansi Jelas</b>
+                <p style="font-size:14px;margin-top:6px">Sesuai durasi paket.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cara" class="container">
+        <div class="reveal">
+            <div class="eyebrow">Cara Order</div>
+            <h2>Mudah, Cepat, Aman</h2>
+            <p>Ikuti 4 langkah simpel ini.</p>
+        </div>
+
+        <div class="grid-3 reveal" style="margin-top:12px">
+            <div class="card"><b>1) Pilih Paket</b>
+                <p style="font-size:14px;margin-top:6px">Tentukan kategori & durasi.</p>
+            </div>
+            <div class="card"><b>2) Isi Data</b>
+                <p style="font-size:14px;margin-top:6px">Masukkan email/akun tujuan.</p>
+            </div>
+            <div class="card"><b>3) Checkout</b>
+                <p style="font-size:14px;margin-top:6px">Bayar via metode tersedia.</p>
+            </div>
+        </div>
+
+        <div class="card reveal" style="margin-top:12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+            <div>
+                <b>Langsung mau order?</b>
+                <p style="font-size:14px;margin-top:4px">Klik tombol di samping untuk lihat paket.</p>
+            </div>
+            <a class="btn btn-gold" href="produk.html">Lihat Produk</a>
+        </div>
+    </section>
+
+    <footer class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="brand"><span class="brand-dot"></span><span>SL STORE</span></div>
+                <p style="font-size:14px;margin-top:6px">Digital premium store legal & cepat.</p>
+            </div>
+            <div>
+                <b>Navigasi</b>
+                <div class="muted" style="display:grid;gap:6px;margin-top:6px">
+                    <a href="produk.html">Produk</a>
+                    <a href="#cara">Cara Order</a>
+                </div>
+            </div>
+            <div>
+                <b>Kontak</b>
+                <div class="muted" style="display:grid;gap:6px;margin-top:6px">
+                    <a href="#cara">WhatsApp Admin</a>
+                    <a href="#cara">Telegram Admin</a>
+                </div>
+            </div>
+        </div>
+        <div style="margin-top:18px;border-top:1px solid var(--line);padding-top:12px;font-size:12px">
+            © <span id="year"></span> SL Store.
+        </div>
+    </footer>
+
+    <a class="float-chat" href="#cara">💬 Chat Admin</a>
+    <script src="app.js"></script>
+</body>
+
+</html>

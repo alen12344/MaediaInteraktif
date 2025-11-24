@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SL Store — Detail Produk</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="aurora"></div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="home.html" class="brand"><span class="brand-dot"></span><span>SL STORE</span></a>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a class="active" href="produk.html">Produk</a>
+            </div>
+            <div class="nav-cta">
+                <a class="btn" href="produk.html">← Kembali</a>
+                <button class="hamburger" id="hamburger"><span></span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" style="display:none">
+            <a href="home.html">Home</a>
+            <a href="produk.html">Produk</a>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div id="detailWrap"></div>
+    </section>
+
+    <footer class="container">
+        <div style="border-top:1px solid var(--line);padding-top:12px;font-size:12px">
+            © <span id="year"></span> SL Store.
+        </div>
+    </footer>
+
+    <a class="float-chat" href="home.html#cara">💬 Chat Admin</a>
+    <script src="app.js"></script>
+</body>
+
+</html>

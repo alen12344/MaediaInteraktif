@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SL Store — Produk</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="aurora"></div>
+
+    <nav class="nav">
+        <div class="nav-inner">
+            <a href="home.html" class="brand"><span class="brand-dot"></span><span>SL STORE</span></a>
+            <div class="nav-links">
+                <a href="home.html">Home</a>
+                <a class="active" href="produk.html">Produk</a>
+                <a href="home.html#benefit">Benefit</a>
+                <a href="home.html#cara">Cara</a>
+            </div>
+            <div class="nav-cta">
+                <a class="btn btn-gold" href="home.html#cara">Chat Admin</a>
+                <button class="hamburger" id="hamburger"><span></span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu" style="display:none">
+            <a href="home.html">Home</a>
+            <a href="produk.html">Produk</a>
+            <a href="home.html#benefit">Benefit</a>
+            <a href="home.html#cara">Cara</a>
+        </div>
+    </nav>
+
+    <section class="container">
+        <div class="reveal" style="display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap">
+            <div>
+                <div class="eyebrow">Paket Produk</div>
+                <h2>Cari & Filter Produk</h2>
+                <p>Ketik nama paket, filter kategori, dan atur harga.</p>
+            </div>
+
+            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+                <div class="tabs">
+                    <div class="tab active" data-tab="capcut">CapCut Pro</div>
+                    <div class="tab" data-tab="youtube">YouTube Premium</div>
+                    <div class="tab" data-tab="chatgpt">ChatGPT Plus</div>
+                    <div class="tab" data-tab="canva">Canva Pro</div>
+                </div>
+
+                <div class="toggle">
+                    <span>Private</span>
+                    <div class="switch" id="priceSwitch">
+                        <div class="knob"></div>
+                    </div>
+                    <span>Team</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="card reveal" style="margin-top:14px; display:grid; gap:10px;">
+            <div style="display:grid; grid-template-columns: 1.2fr .6fr .6fr .6fr; gap:10px;">
+                <input id="searchInput" class="input" placeholder="Cari paket… (contoh: 28 hari, FULLGAR, head)" />
+                <select id="categorySelect" class="input">
+          <option value="all">Semua Kategori</option>
+          <option value="capcut">CapCut Pro</option>
+          <option value="youtube">YouTube Premium</option>
+          <option value="chatgpt">ChatGPT Plus</option>
+          <option value="canva">Canva Pro</option>
+        </select>
+                <input id="minPrice" class="input" type="number" min="0" placeholder="Min Harga" />
+                <input id="maxPrice" class="input" type="number" min="0" placeholder="Max Harga" />
+            </div>
+
+            <!-- chips -->
+            <div class="chips" id="tagChips">
+                <div class="chip active" data-tag="all">Semua</div>
+                <div class="chip" data-tag="fullgar">🛡 Full Garansi</div>
+                <div class="chip" data-tag="nogar">⚠ No Garansi</div>
+                <div class="chip" data-tag="head">👥 Head/Team</div>
+                <div class="chip" data-tag="sold">⛔ Sold Out</div>
+            </div>
+
+            <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+                <select id="sortSelect" class="input" style="max-width:220px;">
+          <option value="popular">Urutkan: Populer</option>
+          <option value="priceAsc">Harga Termurah</option>
+          <option value="priceDesc">Harga Termahal</option>
+          <option value="nameAsc">Nama A–Z</option>
+        </select>
+
+                <button id="clearFilter" class="btn">Reset Filter</button>
+
+                <div class="muted" style="font-size:13px; margin-left:auto;">
+                    Hasil: <span id="resultCount">0</span> paket
+                </div>
+            </div>
+        </div>
+
+        <div id="productGrid" class="grid-3 reveal" style="margin-top:14px"></div>
+    </section>
+
+    <footer class="container">
+        <div style="border-top:1px solid var(--line);padding-top:12px;font-size:12px">
+            © <span id="year"></span> SL Store. All rights reserved.
+        </div>
+    </footer>
+
+    <a class="float-chat" href="home.html#cara">💬 Chat Admin</a>
+    <script src="app.js"></script>
+</body>
+
+</html>
